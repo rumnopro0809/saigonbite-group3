@@ -25,6 +25,18 @@ Design, architecture and UI/UX package. Everything below is the version submitte
 - Report is rebuilt from source with `scripts/build_part2_report.py --pdf`; `scripts/check_part2_deliverables.py` re-runs every submission check.
 - Payments stay simulated (Tier 3); implementation and test evidence belong to Part 3 and are not claimed here.
 
+## Part 3 submission (30/11/2026)
+
+Implementation, testing and deployment package.
+
+| Item | Where |
+|---|---|
+| [readme.txt](readme.txt) | Submission readme: links, demo accounts, local setup (SQL Server + EF6 migrations), team |
+| [docs/part3](docs/part3) | Part 3 report sources (design justification, RTM, test plan and results, lessons learnt, AI log) |
+| Source code release | [v1.0-part3](https://github.com/rumnopro0809/saigonbite-group3/releases/tag/v1.0-part3) |
+| Deployed application | https://qtan1401-001-site1.dtempurl.com/ |
+| Backup demo video | https://youtu.be/xCG6grLebYo |
+
 ## Start here
 
 - [Part 2 design document](docs/part2/README.md)
